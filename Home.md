@@ -94,6 +94,22 @@
 
  • (Main)
 
- • Printer Info
+ <details>
+<summary> • <b>Printer Info</b></summary>
+[About Printer / Printer Info]
 
- • Board Info
+**Anzeige auf dem Display:** `Printer Info`
+
+* **Funktion:** Zeigt allgemeine Software-Informationen deines 3D-Druckers an.
+* **Inhalt:** Hier siehst du die aktuell installierte Marlin-Firmware-Version (**Marlin 2.0.9.1**), das Kompilierungsdatum sowie die offizielle Website des Marlin-Projekts. Dies hilft dir zu überprüfen, ob das Flashen einer neuen Firmware-Version erfolgreich war.
+</details>
+
+<details>
+<summary> • <b>Board Info</b></summary>
+[About Printer / Board Info]
+
+**Anzeige auf dem Display:** `Board Info`
+
+* **Funktion:** Gibt Auskunft über die elektronischen und hardwareseitigen Eigenschaften des verbauten Steuerungselements.
+* **Inhalt:** Zeigt die Details zum installierten **Creality v4.2.2 Mainboard** und dem **GigaDevice GD32F303-RET6** Hauptprozessor (CPU) an, für den diese spezifische Firmware optimiert und angepasst wurde.
+</details>
