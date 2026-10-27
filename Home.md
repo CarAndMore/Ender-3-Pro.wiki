@@ -1,6 +1,6 @@
 # Main Menu
 
-## 🛠️ Motion
+## Motion
 * **(Main)**
 * **Move Axis**
   * *(Motion)*
@@ -15,7 +15,7 @@
 
 ---
 
-## 🌡️ Temperature
+## Temperature
 * **(Main)**
 * **Nozzle:** $0
 * **Bed:** $0
@@ -35,7 +35,7 @@
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Advanced Settings
 
@@ -73,7 +73,7 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 
 ---
 
-## ℹ️ About Printer
+## About Printer
 * **(Main)**
 * **Printer Info**
   * *Zeigt allgemeine Software-Informationen deines 3D-Druckers an.*
