@@ -1,41 +1,46 @@
 # Main Menu
 
-## Motion
-* **(Main)**
-* **Move Axis**
-  * *(Motion)*
-  * Move X
-  * Move Y
-  * Move Z
-  * Extruder
-* **Auto Home**
-* **Level Bed**
-* **Bed Tramming**
-* **Disable Steppers**
+## 🛠️ Motion
+
+### (Main)
+### Move Axis
+#### (Motion)
+#### Move X
+#### Move Y
+#### Move Z
+#### Extruder
+
+### Auto Home
+### Level Bed
+### Bed Tramming
+### Disable Steppers
 
 ---
 
-## Temperature
-* **(Main)**
-* **Nozzle:** $0
-* **Bed:** $0
-* **Fan Speed:** $0
-* **Preheat PLA**
-  * *(Temperature)*
-  * Preheat PLA
-  * Preheat PLA End
-  * Preheat PLA Bed
-  * Preheat PLA
-* **Preheat PETG**
-  * *(Temperature)*
-  * Preheat PETG
-  * Preheat PETG End
-  * Preheat PETG Bed
-* **Cooldown**
+## 🌡️ Temperature
+
+### (Main)
+### Nozzle: $0
+### Bed: $0
+### Fan Speed: $0
+
+### Preheat PLA
+#### (Temperature)
+#### Preheat PLA
+#### Preheat PLA End
+#### Preheat PLA Bed
+
+### Preheat PETG
+#### (Temperature)
+#### Preheat PETG
+#### Preheat PETG End
+#### Preheat PETG Bed
+
+### Cooldown
 
 ---
 
-## Configuration
+## ⚙️ Configuration
 
 ### Advanced Settings
 
@@ -73,28 +78,32 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 
 ---
 
-## About Printer
-* **(Main)**
-* **Printer Info**
-  * *Zeigt allgemeine Software-Informationen deines 3D-Druckers an.*
-  <details>
-  <summary>🔍 <b>Mehr Infos</b></summary>
-  
-  `[About Printer / Printer Info]`
-  
-  **Anzeige auf dem Display:** `Printer Info`
-  
-  * **Inhalt:** Hier siehst du die aktuell installierte Marlin-Firmware-Version (**Marlin 2.0.9.1**), das Kompilierungsdatum sowie die offizielle Website des Marlin-Projekts. Dies hilft dir zu überprüfen, ob das Flashen einer neuen Firmware-Version erfolgreich war.
-  </details>
+## ℹ️ About Printer
 
-* **Board Info**
-  * *Gibt Auskunft über die elektronischen und hardwareseitigen Eigenschaften des verbauten Steuerungselements.*
-  <details>
-  <summary>🔍 <b>Mehr Infos</b></summary>
-  
-  `[About Printer / Board Info]`
-  
-  **Anzeige auf dem Display:** `Board Info`
-  
-  * **Inhalt:** Zeigt die Details zum installierten **Creality v4.2.2 Mainboard** und dem **GigaDevice GD32F303-RET6** Hauptprozessor (CPU) an, für den diese spezifische Firmware optimiert und angepasst wurde.
-  </details>
+### (Main)
+
+### Printer Info
+Zeigt allgemeine Software-Informationen deines 3D-Druckers an.
+
+<details>
+<summary>🔍 <b>Mehr Infos</b></summary>
+
+`[About Printer / Printer Info]`
+
+**Anzeige auf dem Display:** `Printer Info`
+
+* **Inhalt:** Hier siehst du die aktuell installierte Marlin-Firmware-Version (**Marlin 2.0.9.1**), das Kompilierungsdatum sowie die offizielle Website des Marlin-Projekts. Dies hilft dir zu überprüfen, ob das Flashen einer neuen Firmware-Version erfolgreich war.
+</details>
+
+### Board Info
+Gibt Auskunft über die elektronischen und hardwareseitigen Eigenschaften des verbauten Steuerungselements.
+
+<details>
+<summary>🔍 <b>Mehr Infos</b></summary>
+
+`[About Printer / Board Info]`
+
+**Anzeige auf dem Display:** `Board Info`
+
+* **Inhalt:** Zeigt die Details zum installierten **Creality v4.2.2 Mainboard** und dem **GigaDevice GD32F303-RET6** Hauptprozessor (CPU) an, für den diese spezifische Firmware optimiert und angepasst wurde.
+</details>
