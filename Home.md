@@ -3,27 +3,27 @@
 
 ## Motion
 
- • (Main)
+### (Main)
 
- • Move Axis
+ ### Move Axis
 
-  - (Motion)
+  #### (Motion)
 
-  - Move X
+   #### Move X
 
-  - Move Y
+   #### Move Y
 
-  - Move Z
+   #### Move Z
 
-  - Extruder
+   #### Extruder
 
-• Auto Home
+ ### Auto Home
 
-• Level Bed
+ ### Level Bed
 
-• Bed Tramming
+ ### Bed Tramming
 
-• Disable Steppers
+ ### Disable Steppers
 
 ## Temperature
 
