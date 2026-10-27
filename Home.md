@@ -78,6 +78,9 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 
 ---
 
+## Change Filament
+---
+
 ## About Printer
 
 ### (Main)
@@ -107,3 +110,9 @@ Gibt Auskunft über die elektronischen und hardwareseitigen Eigenschaften des ve
 
 * **Inhalt:** Zeigt die Details zum installierten **Creality v4.2.2 Mainboard** und dem **GigaDevice GD32F303-RET6** Hauptprozessor (CPU) an, für den diese spezifische Firmware optimiert und angepasst wurde.
 </details>
+
+---
+
+## Change Media
+
+## Print fom Media
