@@ -2,7 +2,7 @@
 
 ## Motion
 
-### (Main)
+### (Info Screan)
 ### Move Axis
 #### (Motion)
 #### Move X
@@ -19,21 +19,32 @@
 
 ## Temperature
 
-### (Main)
+### (Info Screan)
+
 ### Nozzle: $0
+
 ### Bed: $0
+
 ### Fan Speed: $0
 
 ### Preheat PLA
+
 #### (Temperature)
+
 #### Preheat PLA
+
 #### Preheat PLA End
+
 #### Preheat PLA Bed
 
 ### Preheat PETG
+
 #### (Temperature)
+
 #### Preheat PETG
+
 #### Preheat PETG End
+
 #### Preheat PETG Bed
 
 ### Cooldown
@@ -41,6 +52,8 @@
 ---
 
 ## Configuration
+
+### (Info Screan)
 
 ### Advanced Settings
 
@@ -79,11 +92,19 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 ---
 
 ## Change Filament
+
+### (Info Screan)
+
+### Change Filament
+
+### Load Filament
+
+### Unload Filament
 ---
 
 ## About Printer
 
-### (Main)
+### (Info Screan)
 
 ### Printer Info
 Zeigt allgemeine Software-Informationen deines 3D-Druckers an.
