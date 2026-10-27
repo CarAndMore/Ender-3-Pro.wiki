@@ -59,13 +59,13 @@
 
  • Cooldown
 
-## Configuration
+## > Configuration
 
- ### Advanced Settings
+ ### -/> Advanced Settings
 
-  #### Temperature
+  ### -/-/> Temperature
 
-  ##### PID Autotune E1
+  #### -/-/-/> PID Autotune E1
 
 Startet das automatische Einmessen der Heizwerte für die Düse (Hotend), um Temperaturschwankungen beim Drucken zu verhindern.
 
@@ -80,7 +80,7 @@ Startet das automatische Einmessen der Heizwerte für die Düse (Hotend), um Tem
 * **Wichtig:** Nach erfolgreichem Abschluss musst du unbedingt zurück ins Hauptmenü der `Configuration` gehen und den Befehl `Store Settings` ausführen, da die Werte sonst beim Ausschalten des Druckers verloren gehen!
 </details>
 
-  ##### PID Autotune Bed
+  #### -/-/-/> PID Autotune Bed
 
 Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine konstante Betttemperatur zu halten und wellige Oberflächen im Druck zu vermeiden.
 
@@ -88,7 +88,7 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 <summary> - <b>Mehr infos</b></summary>
 [Configuration / Advanced Settings / Temperature / PID Autotune Bed]
 
-**Anzeige auf dem Display:** `PID Autotune Bed `
+**Anzeige auf dem Display:** `PID Autotune Bed   [60]`
 
 * **Bedienung:** Ein Klick auf den Eintrag öffnet ein kleines Unterfenster, in dem du die gewünschte Zieltemperatur (z. B. deine Standard-Betttemperatur von 60°C für PLA oder 75°C für PETG) über das Drehrad einstellst. Ein weiterer Klick startet den Prozess.
 * **Dauer:** Das Tuning des Betts dauert aufgrund der großen Masse etwas länger als bei der Düse. Der Vorgang läuft vollautomatisch im Hintergrund und nimmt etwa 10 bis 15 Minuten in Anspruch.
@@ -96,11 +96,11 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 
 </details>
 
-## About Printer
+## > About Printer
 
- • (Main)
+ ### -/> (Main)
 
- • Printer Info
+ ### -/> Printer Info
 
    Zeigt allgemeine Software-Informationen deines 3D-Druckers an.
 
@@ -113,7 +113,7 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 * **Inhalt:** Hier siehst du die aktuell installierte Marlin-Firmware-Version (**Marlin 2.0.9.1**), das Kompilierungsdatum sowie die offizielle Website des Marlin-Projekts. Dies hilft dir zu überprüfen, ob das Flashen einer neuen Firmware-Version erfolgreich war.
 </details>
 
- • Board Info
+ ### -/> Board Info
 
    Gibt Auskunft über die elektronischen und hardwareseitigen Eigenschaften des verbauten Steuerungselements.
 
