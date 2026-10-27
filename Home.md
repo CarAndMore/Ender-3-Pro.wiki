@@ -1,6 +1,6 @@
 # Main Menu
 
-## 🛠️ Motion
+## Motion
 
 ### (Main)
 ### Move Axis
@@ -17,7 +17,7 @@
 
 ---
 
-## 🌡️ Temperature
+## Temperature
 
 ### (Main)
 ### Nozzle: $0
@@ -40,7 +40,7 @@
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Advanced Settings
 
@@ -78,7 +78,7 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 
 ---
 
-## ℹ️ About Printer
+## About Printer
 
 ### (Main)
 
