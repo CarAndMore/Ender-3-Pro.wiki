@@ -2,7 +2,7 @@
 
 ## Motion
 
-### (Info Screan)
+### Info Screan (Zurück)
 ### Move Axis
 #### (Motion)
 #### Move X
@@ -11,16 +11,16 @@
 #### Extruder
 
 ### Auto Home
-### Level Bed
 ### Bed Tramming
+### Level Bed
 ### Disable Steppers
 
 ---
 
 ## Temperature
 
-### (Info Screan)
-
+### Info Screan (Zurück)
+ 
 ### Nozzle: $0
 
 ### Bed: $0
@@ -29,8 +29,7 @@
 
 ### Preheat PLA
 
-#### (Temperature)
-
+#### Temperature  (Zurück)
 #### Preheat PLA
 
 #### Preheat PLA End
@@ -39,7 +38,7 @@
 
 ### Preheat PETG
 
-#### (Temperature)
+#### Temperature (Zurück)
 
 #### Preheat PETG
 
@@ -53,12 +52,51 @@
 
 ## Configuration
 
-### (Info Screan)
+### Info Screan (Zurück)
 
 ### Advanced Settings
 
-#### Temperature
+#### Configuration (Zurück)
 
+#### Steps/mm
+##### Advanced Settings (Zurück)
+##### X Steps/mm
+##### Y Steps/mm
+##### Z Steps/mm
+##### E Steps/mm
+
+#### Acceleration
+##### Advanced Settings (Zurück)
+##### A-max X
+##### A-max Y
+##### A-max Z
+##### A-max E
+#####  A-retract
+##### A-travel
+
+#### Velocity
+##### Advanced Settings (Zurück)
+##### Vmax X
+##### Vmax Y
+##### Vmax Z
+##### max E
+##### Vmin
+##### Vtravel
+
+#### Jerk
+##### Advanced Settings (Zurück)
+##### Vx-jerk
+##### Vy-jerk
+##### Vz-jerk
+##### Ve-jerk
+
+#### Linear Advance
+##### Advanced Settings (Zurück)
+##### K-Factor: 0.22
+
+#### Temperature
+ 
+##### Temperature (Zurück)
 ##### PID Autotune E1
 Startet das automatische Einmessen der Heizwerte für die Düse (Hotend), um Temperaturschwankungen beim Drucken zu verhindern.
 
@@ -89,11 +127,16 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 * **Wichtig:** Sobald das Display wieder normal lesbar ist, wurden die neuen Werte berechnet. Gehe danach im Menü zurück auf `Configuration` und wähle `Store Settings`, um die Werte dauerhaft im EEPROM des Druckers zu sichern!
 </details>
 
+### Probe Z-Offset
+
+### Store Settings
+### Load Settings
+### Restore Defaults
 ---
 
 ## Change Filament
 
-### (Info Screan)
+### Info Screan (Zurück)
 
 ### Change Filament
 
@@ -104,7 +147,7 @@ Startet das automatische Einmessen der Heizwerte für das Heizbett, um eine kons
 
 ## About Printer
 
-### (Info Screan)
+### Info Screan (Zurück)
 
 ### Printer Info
 Zeigt allgemeine Software-Informationen deines 3D-Druckers an.
