@@ -69,8 +69,8 @@
         * K-Factor: 0.22
       * **Temperature**
         * Temperature
-        * PID Autotune E1
-        * PID Autotune Bed
+        * [PID Autotune E1](PID-Autotune-E1)
+        * [PID Autotune Bed](PID-Autotune-Bed)
       * Probe Z-Offset
       * Store Settings
       * Load Settings
