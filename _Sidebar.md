@@ -1,88 +1,142 @@
-* **Main Menu**
-  * Info Screan
-  * **Motion**
-    * main
-    * **Move Axis**
-      * Motion
-      * Move X
-      * Move Y
-      * Move Z
-      * Extruder
-    * Auto Home
-    * **Bed Tramming**
-      * left/front
-      * right/front
-      * left/back
-      * right/back
-    * Level Bed
-    * Disable Steppers
-  * **Temperature**
-    * Main
-    * Nozzle
-    * Bed
-    * Fan Speed
-    * **Preheat PLA**
-      * Temperature
-      * Preheat PLA
-      * Preheat PLA End
-      * Preheat PLA Bed
-    * **Preheat PETG**
-      * Temperature
-      * Preheat PETG
-      * Preheat PETG End
-      * Preheat PETG Bed
-    * Cooldown
-  * **Configuration**
-    * Main
-    * **Advanced Settings**
-      * Configuration
-      * **Steps/mm**
-        * Advanced Settings
-        * X Steps/mm
-        * Y Steps/mm
-        * Z Steps/mm
-        * E Steps/mm
-      * **Acceleration**
-        * Advanced Settings
-        * A-max X
-        * A-max Y
-        * A-max Z
-        * A-max E
-        * A-retract
-        * A-travel
-      * **Velocity**
-        * Advanced Settings
-        * Vmax X
-        * Vmax Y
-        * Vmax Z
-        * max E
-        * Vmin
-        * Vtravel
-      * **Jerk**
-        * Advanced Settings
-        * Vx-jerk
-        * Vy-jerk
-        * Vz-jerk
-        * Ve-jerk
-      * **Linear Advance**
-        * Advanced Settings
-        * K-Factor: 0.22
-      * **Temperature**
-        * Temperature
-        * [PID Autotune E1](PID-Autotune-E1)
-        * [PID Autotune Bed](PID-Autotune-Bed)
-      * Probe Z-Offset
-      * Store Settings
-      * Load Settings
-      * Restore Defaults
-  * **Change Filament**
-    * main
-    * Change Filament
-    * Load Filament
-    * Unload Filament
-  * **About Printer**
-    * main
-    * Printer Info
-    * Board Info
-  * Change Media
-  * Print from Media
+## Main Menu
+
+* Info Screan
+* <details><summary><b>Motion</b></summary>
+  <ul>
+  <li>main</li>
+  <li><details><summary>Move Axis</summary>
+    <ul>
+    <li>Motion</li>
+    <li>Move X</li>
+    <li>Move Y</li>
+    <li>Move Z</li>
+    <li>Extruder</li>
+    </ul>
+  </details></li>
+  <li>Auto Home</li>
+  <li><details><summary>Bed Tramming</summary>
+    <ul>
+    <li>left/front</li>
+    <li>right/front</li>
+    <li>left/back</li>
+    <li>right/back</li>
+    </ul>
+  </details></li>
+  <li>Level Bed</li>
+  <li>Disable Steppers</li>
+  </ul>
+</details>
+
+* <details><summary><b>Temperature</b></summary>
+  <ul>
+  <li>Main</li>
+  <li>Nozzle</li>
+  <li>Bed</li>
+  <li>Fan Speed</li>
+  <li><details><summary>Preheat PLA</summary>
+    <ul>
+    <li>Temperature</li>
+    <li>Preheat PLA</li>
+    <li>Preheat PLA End</li>
+    <li>Preheat PLA Bed</li>
+    </ul>
+  </details></li>
+  <li><details><summary>Preheat PETG</summary>
+    <ul>
+    <li>Temperature</li>
+    <li>Preheat PETG</li>
+    <li>Preheat PETG End</li>
+    <li>Preheat PETG Bed</li>
+    </ul>
+  </details></li>
+  <li>Cooldown</li>
+  </ul>
+</details>
+
+* <details><summary><b>Configuration</b></summary>
+  <ul>
+  <li>Main</li>
+  <li><details><summary><b>Advanced Settings</b></summary>
+    <ul>
+    <li>Configuration</li>
+    <li><details><summary><b>Steps/mm</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>X Steps/mm</li>
+      <li>Y Steps/mm</li>
+      <li>Z Steps/mm</li>
+      <li>E-Steps-mm</li>
+      </ul>
+    </details></li>
+    <li><details><summary><b>Acceleration</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>A-max X</li>
+      <li>A-max Y</li>
+      <li>A-max Z</li>
+      <li>A-max E</li>
+      <li>A-retract</li>
+      <li>A-travel</li>
+      </ul>
+    </details></li>
+    <li><details><summary><b>Velocity</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>Vmax X</li>
+      <li>Vmax Y</li>
+      <li>Vmax Z</li>
+      <li>max E</li>
+      <li>Vmin</li>
+      <li>Vtravel</li>
+      </ul>
+    </details></li>
+    <li><details><summary><b>Jerk</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>Vx-jerk</li>
+      <li>Vy-jerk</li>
+      <li>Vz-jerk</li>
+      <li>Ve-jerk</li>
+      </ul>
+    </details></li>
+    <li><details><summary><b>Linear Advance</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>K-Factor: 0.22</li>
+      </ul>
+    </details></li>
+    <li><details><summary><b>Temperature</b></summary>
+      <ul>
+      <li>Temperature</li>
+      <li> <a href="PID-Autotune-E1">PID Autotune E1</a></li>
+      <li> <a href="PID-Autotune-Bed">PID Autotune Bed</a></li>
+      </ul>
+    </details></li>
+    </ul>
+  </details></li>
+    <li>Probe Z-Offset</li>
+    <li>Store Settings</li>
+    <li>Load Settings</li>
+    <li>Restore Defaults</li>
+  </ul>
+</details>
+
+* <details><summary><b>Change Filament</b></summary>
+  <ul>
+  <li>main</li>
+  <li>Change Filament</li>
+  <li>Load Filament</li>
+  <li>Unload Filament</li>
+  </ul>
+</details>
+
+* <details><summary><b>About Printer</b></summary>
+  <ul>
+  <li>main</li>
+  <li>Printer Info</li>
+  <li>Board Info</li>
+  </ul>
+</details>
+
+* Change Media
+* Print from Media
