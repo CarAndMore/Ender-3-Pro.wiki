@@ -52,16 +52,16 @@ Info Screan
   <li><details><summary><b>Advanced Settings</b></summary>
     <ul>
     <li>Configuration</li>
-    <li>Set Home Offsets</li>
+    <li><a href="Set-Home-Offsets">Set Home Offsets</a></li>
     <li><details><summary><b>Velocity</b></summary>
       <ul>
       <li>Advanced Settings</li>
-      <li>Vmax X</li>
-      <li>Vmax Y</li>
-      <li>Vmax Z</li>
-      <li>Vmax E</li>
-      <li>Vmin</li>
-      <li>Vtrav Min</li>
+      <li><a href="Vmax-X">Vmax X</a></li>
+      <li><a href="Vmax-Y">Vmax Y</a></li>
+      <li><a href="Vmax-Z">Vmax Z</a></li>
+      <li><a href="Vmax-E">Vmax E</a></li>
+      <li><a href="Vmin">Vmin</a></li>
+      <li><a href="Vtrav-Min">Vtrav Min</a></li>
       </ul>
     </details></li>
     <li><details><summary><b>Acceleration</b></summary>
@@ -79,18 +79,18 @@ Info Screan
     <li><details><summary><b>Jerk</b></summary>
       <ul>
       <li>Advanced Settings</li>
-      <li>VX-Jerk</li>
-      <li>VY-Jerk</li>
-      <li>VZ-Jerk</li>
-      <li>VE-Jerk</li>
+      <li><a href="VX-Jerk">VX-Jerk</a></li>
+      <li><a href="VY-Jerk">VY-Jerk</a></li>
+      <li><a href="VZ-Jerk">VZ-Jerk</a></li>
+      <li><a href="VE-Jerk">VE-Jerk</a></li>
       </ul>
     </details></li>
     <li><details><summary><b>Probe Offsets</b></summary>
       <ul>
       <li>Advanced Settings</li>
-      <li>Probe X Offset</li>
-      <li>Probe Y Offset</li>
-      <li>Probe Z Offset</li>
+      <li><a href="Probe-X-Offset">Probe X Offset</a></li>
+      <li><a href="Probe-Y-Offset">Probe Y Offset</a></li>
+      <li><a href="Probe-Z-Offset">Probe Z Offset</a></li>
       </ul>
     </details></li>
     <li><details><summary><b>Steps/mm</b></summary>
@@ -122,7 +122,7 @@ Info Screan
        <li><a href="load-mm">Load</a></li>
       </ul>
     </details></li>
-    <li>Initialize EEPROM</li>
+    <li><a href="Initialize-EEPROM">Initialize EEPROM</a></li>
     </ul>
   </details></li>
     <li><a href="Configuration-‐-Probe-Z-Offset">Probe Z Offset</a></li>
