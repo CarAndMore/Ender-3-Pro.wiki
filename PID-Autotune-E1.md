@@ -7,3 +7,6 @@
 * **Dauer:** Der Vorgang läuft vollautomatisch im Hintergrund und dauert zwischen 5 und 10 Minuten. Der Drucker heizt dabei mehrmals auf und kühlt wieder ab.
 
 * **Wichtig:** Nach erfolgreichem Abschluss musst du unbedingt zurück ins Hauptmenü der `Configuration` gehen und den Befehl `Store Settings` ausführen, da die Werte sonst beim Ausschalten des Druckers verloren gehen!
+
+***
+*Hinweis: Diese Informationstexte wurden mit Hilfe einer künstlichen Intelligenz (KI) erstellt.*
