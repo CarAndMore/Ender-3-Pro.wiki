@@ -3,10 +3,10 @@
 Info Screan
 <details><summary><b>Motion</b></summary>
   <ul>
-  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
+  <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
   <li><details><summary>Move Axis</summary>
     <ul>
-    <li>Motion</li>
+    <li><span title="Zurück zum übergeordneten Menü">Motion</span></li>
     <li><a href="Move-X">Move X</a></li>
     <li><a href="Move-Y">Move Y</a></li>
     <li><a href="Move-Z">Move Z</a></li>
@@ -22,13 +22,13 @@ Info Screan
 
 <details><summary><b>Temperature</b></summary>
   <ul>
-  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
+  <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
   <li>Nozzle</li>
   <li>Bed</li>
   <li>Fan Speed</li>
   <li><details><summary>Preheat PLA</summary>
     <ul>
-    <li>Temperature</li>
+    <li><span title="Zurück zum übergeordneten Menü">Temperature</span></li>
     <li>Preheat PLA</li>
     <li>Preheat PLA End</li>
     <li>Preheat PLA Bed</li>
@@ -36,7 +36,7 @@ Info Screan
   </details></li>
   <li><details><summary>Preheat PETG</summary>
     <ul>
-    <li>Temperature</li>
+    <li><span title="Zurück zum übergeordneten Menü">Temperature</span></li>
     <li>Preheat PETG</li>
     <li>Preheat PETG End</li>
     <li>Preheat PETG Bed</li>
@@ -48,14 +48,14 @@ Info Screan
 
 <details><summary><b>Configuration</b></summary>
   <ul>
-  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
+  <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
   <li><details><summary><b>Advanced Settings</b></summary>
     <ul>
-    <li>Configuration</li>
+    <li><span title="Zurück zum übergeordneten Menü">Configuration</span></li>
     <li><a href="Set-Home-Offsets">Set Home Offsets</a></li>
     <li><details><summary><b>Velocity</b></summary>
       <ul>
-      <li>Advanced Settings</li>
+      <li><span title="Zurück zum übergeordneten Menü">Advanced Settings</span></li>
       <li><a href="Vmax-X">Vmax X</a></li>
       <li><a href="Vmax-Y">Vmax Y</a></li>
       <li><a href="Vmax-Z">Vmax Z</a></li>
@@ -66,7 +66,7 @@ Info Screan
     </details></li>
     <li><details><summary><b>Acceleration</b></summary>
       <ul>
-      <li>Advanced Settings</li>
+      <li><span title="Zurück zum übergeordneten Menü">Advanced Settings</span></li>
       <li><a href="Accel">Accel</li>
       <li><a href="A-Retract">A-Retract</a></li>
       <li><a href="A-Travel">A-Travel</a></li>
@@ -78,7 +78,7 @@ Info Screan
     </details></li>
     <li><details><summary><b>Jerk</b></summary>
       <ul>
-      <li>Advanced Settings</li>
+      <li><span title="Zurück zum übergeordneten Menü">Advanced Settings</span></li>
       <li><a href="VX-Jerk">VX-Jerk</a></li>
       <li><a href="VY-Jerk">VY-Jerk</a></li>
       <li><a href="VZ-Jerk">VZ-Jerk</a></li>
@@ -87,7 +87,7 @@ Info Screan
     </details></li>
     <li><details><summary><b>Probe Offsets</b></summary>
       <ul>
-      <li>Advanced Settings</li>
+      <li><span title="Zurück zum übergeordneten Menü">Advanced Settings</span></li>
       <li><a href="Probe-X-Offset">Probe X Offset</a></li>
       <li><a href="Probe-Y-Offset">Probe Y Offset</a></li>
       <li><a href="Probe-Z-Offset">Probe Z Offset</a></li>
@@ -95,7 +95,7 @@ Info Screan
     </details></li>
     <li><details><summary><b>Steps/mm</b></summary>
       <ul>
-      <li>Advanced Settings</li>
+      <li><span title="Zurück zum übergeordneten Menü">Advanced Settings</span></li>
       <li><a href="X-Steps-mm">X Steps/mm</a></li>
       <li><a href="Y-Steps-mm">Y Steps/mm</a></li>
       <li><a href="Z-Steps-mm">Z Steps/mm</a></li>
@@ -104,7 +104,7 @@ Info Screan
     </details></li>
     <li><details><summary><b>Temperature</b></summary>
       <ul>
-      <li>Advanced Settings</li>
+      <li><span title="Zurück zum übergeordneten Menü">Advanced Settings</span></li>
       <li><a href="Temperature-‐-Autotemp">Autotemp</li>
       <li><a href="Temperature-‐-Min">t Min</a></li>
       <li><a href="Temperature-‐-Max">t Max</a></li>
@@ -115,7 +115,7 @@ Info Screan
     </details></li>
     <li><details><summary><b>Filament</b></summary>
       <ul>
-       <li>Advanced Settings</li>
+       <li><span title="Zurück zum übergeordneten Menü">Advanced Settings</span></li>
        <li><a href="Advance-K">Advance K</a></li>
        <li><a href="E-in-mm³">E in mm^3</a></li>
        <li><a href="Unload-mm">Unload</a></li>
@@ -128,7 +128,7 @@ Info Screan
     <li><a href="Configuration-‐-Probe-Z-Offset">Probe Z Offset</a></li>
     <li><details><summary><b>BLTouch</b></summary>
       <ul>
-      <li>Configuration</li>
+      <li><span title="Zurück zum übergeordneten Menü">Configuration</span></li>
       <li> <a href="BLTouch-‐-Reset">Reset</a> </li>
       <li> <a href="BLTouch-‐-Self‐Test">Self-Test</a> </li>
       <li> <a href="BLTouch-‐-Deploy">Deploy</a> </li>
@@ -147,7 +147,7 @@ Info Screan
 
 <details><summary><b>Change Filament</b></summary>
   <ul>
-  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
+  <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
   <li>Change Filament</li>
   <li>Load Filament</li>
   <li>Unload Filament</li>
@@ -156,7 +156,7 @@ Info Screan
 
 <details><summary><b>About Printer</b></summary>
   <ul>
-  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
+  <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
   <li>Printer Info</li>
   <li>Board Info</li>
   <li>Thermistors</li>
