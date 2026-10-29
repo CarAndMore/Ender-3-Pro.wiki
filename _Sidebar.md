@@ -3,7 +3,7 @@
 Info Screan
 <details><summary><b>Motion</b></summary>
   <ul>
-  <li>main</li>
+  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
   <li><details><summary>Move Axis</summary>
     <ul>
     <li>Motion</li>
@@ -22,7 +22,7 @@ Info Screan
 
 <details><summary><b>Temperature</b></summary>
   <ul>
-  <li>Main</li>
+  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
   <li>Nozzle</li>
   <li>Bed</li>
   <li>Fan Speed</li>
@@ -48,7 +48,7 @@ Info Screan
 
 <details><summary><b>Configuration</b></summary>
   <ul>
-  <li>Main</li>
+  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
   <li><details><summary><b>Advanced Settings</b></summary>
     <ul>
     <li>Configuration</li>
@@ -147,7 +147,7 @@ Info Screan
 
 <details><summary><b>Change Filament</b></summary>
   <ul>
-  <li>Main</li>
+  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
   <li>Change Filament</li>
   <li>Load Filament</li>
   <li>Unload Filament</li>
@@ -156,7 +156,7 @@ Info Screan
 
 <details><summary><b>About Printer</b></summary>
   <ul>
-  <li>Main</li>
+  <li><span title="Zurück zum übergeordneten Menü">main</span></li>
   <li>Printer Info</li>
   <li>Board Info</li>
   <li>Thermistors</li>
