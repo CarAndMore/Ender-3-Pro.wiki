@@ -115,7 +115,7 @@ Info Screan
     </details></li>
     </ul>
   </details></li>
-    <li>Probe Z-Offset</li>
+    <li><a href="Configuration-‐-Probe-Z-Offset">Probe Z Offset</a></li>
     <li><details><summary><b>BLTouch</b></summary>
       <ul>
       <li>Configuration</li>
@@ -126,12 +126,12 @@ Info Screan
       <li> <a href="BLTouch-‐-SW‐Mode-(Software‐Mode)">SW-Mode</a> </li>
       </ul>
     </details></li>
-    <li>Power Outage</li>
-    <li>Preheat PLA Conf</li>
-    <li>Preheat PETG Conf</li>
-    <li>Store Settings</li>
-    <li>Load Settings</li>
-    <li>Restore Defaults</li>
+    <li><a href="Configuration-‐-Power-Outage-(Stromausfall‐Absicherung)">Power Outage</a></li>
+    <li><a href="Configuration-‐-Preheat-PLA-Conf---Preheat-PETG-Conf">Preheat PLA Conf</a></li>
+    <li><a href="Configuration-‐-Preheat-PLA-Conf---Preheat-PETG-Conf">Preheat PETG Conf</a></li>
+    <li><a href="Store-Settings">Store-Settings</a></li>
+    <li><a href="Load-Settings">Load-Settings</a></li>
+    <li><a href="Restore-Defaults-(Werkseinstellung)">Restore Defaults</a></li>
   </ul>
 </details>
 
