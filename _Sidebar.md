@@ -115,7 +115,17 @@
     </ul>
   </details></li>
     <li>Probe Z-Offset</li>
-    <li>Store Settings</li>
+    <li><details><summary><b>BLTouch</b></summary>
+      <ul>
+      <li>Configuration</li>
+      <li> <a href="BLTouch-‐-Reset">Reset</a> </li>
+      <li> <a href="BLTouch-‐-Self‐Test">Self-Test</a> </li>
+      <li> <a href="BLTouch-‐-Deploy">Deploy</a> </li>
+      <li> <a href="BLTouch-‐-Stow">Stow</a> </li>
+      <li> <a href="BLTouch-‐-SW‐Mode-(Software‐Mode)">SW-Mode</a> </li>
+      </ul>
+    </details></li>
+    <li>Store Settings</li>BLTouch
     <li>Load Settings</li>
     <li>Restore Defaults</li>
   </ul>
