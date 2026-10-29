@@ -52,6 +52,47 @@ Info Screan
   <li><details><summary><b>Advanced Settings</b></summary>
     <ul>
     <li>Configuration</li>
+    <li>Set Home Offsets</li>
+    <li><details><summary><b>Velocity</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>Vmax X</li>
+      <li>Vmax Y</li>
+      <li>Vmax Z</li>
+      <li>Vmax E</li>
+      <li>Vmin</li>
+      <li>Vtrav Min</li>
+      </ul>
+    </details></li>
+    <li><details><summary><b>Acceleration</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>Accel</li>
+      <li>A-Retract</li>
+      <li>A-Travel</li>
+      <li>A-max X</li>
+      <li>A-max Y</li>
+      <li>A-max Z</li>
+      <li>A-max E</li>
+      </ul>
+    </details></li>
+    <li><details><summary><b>Jerk</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>VX-Jerk</li>
+      <li>VY-Jerk</li>
+      <li>VZ-Jerk</li>
+      <li>VE-Jerk</li>
+      </ul>
+    </details></li>
+    <li><details><summary><b>Probe Offsets</b></summary>
+      <ul>
+      <li>Advanced Settings</li>
+      <li>Probe X Offset</li>
+      <li>Probe Y Offset</li>
+      <li>Probe Z Offset</li>
+      </ul>
+    </details></li>
     <li><details><summary><b>Steps/mm</b></summary>
       <ul>
       <li>Advanced Settings</li>
@@ -61,51 +102,27 @@ Info Screan
       <li>E-Steps-mm</li>
       </ul>
     </details></li>
-    <li><details><summary><b>Acceleration</b></summary>
-      <ul>
-      <li>Advanced Settings</li>
-      <li>A-max X</li>
-      <li>A-max Y</li>
-      <li>A-max Z</li>
-      <li>A-max E</li>
-      <li>A-retract</li>
-      <li>A-travel</li>
-      </ul>
-    </details></li>
-    <li><details><summary><b>Velocity</b></summary>
-      <ul>
-      <li>Advanced Settings</li>
-      <li>Vmax X</li>
-      <li>Vmax Y</li>
-      <li>Vmax Z</li>
-      <li>max E</li>
-      <li>Vmin</li>
-      <li>Vtravel</li>
-      </ul>
-    </details></li>
-    <li><details><summary><b>Jerk</b></summary>
-      <ul>
-      <li>Advanced Settings</li>
-      <li>Vx-jerk</li>
-      <li>Vy-jerk</li>
-      <li>Vz-jerk</li>
-      <li>Ve-jerk</li>
-      </ul>
-    </details></li>
-    <li><details><summary><b>Linear Advance</b></summary>
-      <ul>
-      <li>Advanced Settings</li>
-      <li>K-Factor: 0.22</li>
-      </ul>
-    </details></li>
     <li><details><summary><b>Temperature</b></summary>
       <ul>
       <li>Advanced Settings</li>
-      <li>?? ??</li>
+      <li>Autotemp</li>
+      <li>t Min</li>
+      <li>t Max</li>
+      <li>t Fact</li>
       <li> <a href="PID-Autotune-E1">PID Autotune E1</a></li>
       <li> <a href="PID-Autotune-Bed">PID Autotune Bed</a></li>
       </ul>
     </details></li>
+    <li><details><summary><b>Filament</b></summary>
+      <ul>
+       <li>Advanced Settings</li>
+       <li>Advance K</li>
+       <li>E in mm^3</li>
+       <li>Unload</li>
+       <li>Load</li>
+      </ul>
+    </details></li>
+    <li>Initialize EEPROM</li>
     </ul>
   </details></li>
     <li><a href="Configuration-‐-Probe-Z-Offset">Probe Z Offset</a></li>
