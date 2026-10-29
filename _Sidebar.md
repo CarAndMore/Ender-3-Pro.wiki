@@ -7,10 +7,10 @@ Info Screan
   <li><details><summary>Move Axis</summary>
     <ul>
     <li>Motion</li>
-    <li>Move X</li>
-    <li>Move Y</li>
-    <li>Move Z</li>
-    <li>Extruder</li>
+    <li><a href="Move-X">Move X</a></li>
+    <li><a href="Move-Y">Move Y</a></li>
+    <li><a href="Move-Z">Move Z</a></li>
+    <li><a href="Move-‐-Extruder">Extruder</a></li>
     </ul>
   </details></li>
   <li>Auto Home</li>
