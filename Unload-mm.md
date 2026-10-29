@@ -4,5 +4,5 @@
 
 * **Wichtig:** Ist der Wert zu kurz eingestellt, verbleibt das Filament noch im Extrudergetriebe und lässt sich nicht leicht entnehmen. Vergiss nicht, den geänderten Wert über 'Store Settings' dauerhaft im EEPROM zu sichern!
 
----
-*Hinweis: Diese Informationstexte wurden mit Hilfe einer künstlichen Intelligenz (KI) erstellt.
+***
+*Hinweis: Diese Informationstexte wurden mit Hilfe einer künstlichen Intelligenz (KI) erstellt.*
