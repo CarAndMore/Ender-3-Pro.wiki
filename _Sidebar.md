@@ -96,19 +96,19 @@ Info Screan
     <li><details><summary><b>Steps/mm</b></summary>
       <ul>
       <li>Advanced Settings</li>
-      <li>X Steps/mm</li>
-      <li>Y Steps/mm</li>
-      <li>Z Steps/mm</li>
-      <li>E-Steps-mm</li>
+      <li><a href="X-Steps-mm">X Steps/mm</a></li>
+      <li><a href="Y-Steps-mm">Y Steps/mm</a></li>
+      <li><a href="Z-Steps-mm">Z Steps/mm</a></li>
+      <li><a href="E‐Steps-mm">E-Steps-mm</a></li>
       </ul>
     </details></li>
     <li><details><summary><b>Temperature</b></summary>
       <ul>
       <li>Advanced Settings</li>
-      <li>Autotemp</li>
-      <li>t Min</li>
-      <li>t Max</li>
-      <li>t Fact</li>
+      <li><a href="Temperature-‐-Autotemp">Autotemp</li>
+      <li><a href="Temperature-‐-Min">t Min</a></li>
+      <li><a href="Temperature-‐-Max">t Max</a></li>
+      <li><a href="Temperature-‐-Fact">t Fact</a></li>
       <li> <a href="PID-Autotune-E1">PID Autotune E1</a></li>
       <li> <a href="PID-Autotune-Bed">PID Autotune Bed</a></li>
       </ul>
@@ -116,10 +116,10 @@ Info Screan
     <li><details><summary><b>Filament</b></summary>
       <ul>
        <li>Advanced Settings</li>
-       <li>Advance K</li>
-       <li>E in mm^3</li>
-       <li>Unload</li>
-       <li>Load</li>
+       <li><a href="Advance-K">Advance K</a></li>
+       <li><a href="E-in-mm³">E in mm^3</a></li>
+       <li><a href="Unload-mm">Unload</a></li>
+       <li><a href="load-mm">Load</a></li>
       </ul>
     </details></li>
     <li>Initialize EEPROM</li>
