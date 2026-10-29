@@ -67,13 +67,13 @@ Info Screan
     <li><details><summary><b>Acceleration</b></summary>
       <ul>
       <li>Advanced Settings</li>
-      <li>Accel</li>
-      <li>A-Retract</li>
-      <li>A-Travel</li>
-      <li>A-max X</li>
-      <li>A-max Y</li>
-      <li>A-max Z</li>
-      <li>A-max E</li>
+      <li><a href="Accel">Accel</li>
+      <li><a href="A-Retract">A-Retract</a></li>
+      <li><a href="A-Travel">A-Travel</a></li>
+      <li><a href="A‐max-X">A-max X</a></li>
+      <li><a href="A‐max-Y">A-max Y</a></li>
+      <li><a href="A‐max-Z">A-max Z</a></li>
+      <li><a href="A‐max-E">A-max E</a></li>
       </ul>
     </details></li>
     <li><details><summary><b>Jerk</b></summary>
