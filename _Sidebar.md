@@ -14,15 +14,8 @@ Info Screan
     </ul>
   </details></li>
   <li>Auto Home</li>
-  <li><details><summary>Bed Tramming</summary>
-    <ul>
-    <li>left/front</li>
-    <li>right/front</li>
-    <li>left/back</li>
-    <li>right/back</li>
-    </ul>
-  </details></li>
-  <li>Level Bed</li>
+  <li>Tramming Wizard</li>
+  <li>Bed Leveling</li>
   <li>Disable Steppers</li>
   </ul>
 </details>
