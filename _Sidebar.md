@@ -1,7 +1,7 @@
 ## Main Menu
 
-* Info Screan
-* <details><summary><b>Motion</b></summary>
+Info Screan
+<details><summary><b>Motion</b></summary>
   <ul>
   <li>main</li>
   <li><details><summary>Move Axis</summary>
@@ -27,7 +27,7 @@
   </ul>
 </details>
 
-* <details><summary><b>Temperature</b></summary>
+<details><summary><b>Temperature</b></summary>
   <ul>
   <li>Main</li>
   <li>Nozzle</li>
@@ -53,7 +53,7 @@
   </ul>
 </details>
 
-* <details><summary><b>Configuration</b></summary>
+<details><summary><b>Configuration</b></summary>
   <ul>
   <li>Main</li>
   <li><details><summary><b>Advanced Settings</b></summary>
@@ -107,7 +107,8 @@
     </details></li>
     <li><details><summary><b>Temperature</b></summary>
       <ul>
-      <li>Temperature</li>
+      <li>Advanced Settings</li>
+      <li>?? ??</li>
       <li> <a href="PID-Autotune-E1">PID Autotune E1</a></li>
       <li> <a href="PID-Autotune-Bed">PID Autotune Bed</a></li>
       </ul>
@@ -125,28 +126,35 @@
       <li> <a href="BLTouch-‐-SW‐Mode-(Software‐Mode)">SW-Mode</a> </li>
       </ul>
     </details></li>
-    <li>Store Settings</li>BLTouch
+    <li>Power Outage</li>
+    <li>Preheat PLA Conf</li>
+    <li>Preheat PETG Conf</li>
+    <li>Store Settings</li>
     <li>Load Settings</li>
     <li>Restore Defaults</li>
   </ul>
 </details>
 
-* <details><summary><b>Change Filament</b></summary>
+<details><summary><b>Change Filament</b></summary>
   <ul>
-  <li>main</li>
+  <li>Main</li>
   <li>Change Filament</li>
   <li>Load Filament</li>
   <li>Unload Filament</li>
   </ul>
 </details>
 
-* <details><summary><b>About Printer</b></summary>
+<details><summary><b>About Printer</b></summary>
   <ul>
-  <li>main</li>
+  <li>Main</li>
   <li>Printer Info</li>
   <li>Board Info</li>
+  <li>Thermistors</li>
   </ul>
 </details>
 
-* Change Media
-* Print from Media
+<details><summary><b>Change Media</b></summary>
+</details>
+
+<details><summary><b>Print From Media</b></summary>
+</details>
