@@ -159,7 +159,17 @@ Info Screan
   <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
   <li>Printer Info</li>
   <li>Board Info</li>
-  <li>Thermistors</li>
+  <li><details><summary><b>Thermistors</summary>
+      <ul>
+      <li> <a href="E1-(Hotend‐Thermistor)">E1</a> </li>
+      <li> <a href="Min-Temp-&-Max-Temp-(Temperaturgrenzen)">Min Temp</a> </li>
+      <li> <a href="Min-Temp-&-Max-Temp-(Temperaturgrenzen)">Max Temp</a> </li>
+      <li> <a href="Runaway-Watch">Runaway Watch</a> </li>
+      <li> <a href="BED-(Heizbett‐Thermistor)">BED</a> </li>
+      <li> <a href="Min-Temp-&-Max-Temp-(Temperaturgrenzen)">Min Temp</a> </li>
+      <li> <a href="Min-Temp-&-Max-Temp-(Temperaturgrenzen)">Max Temp</a> </li>
+      </ul>
+    </details></li>
   </ul>
 </details>
 
