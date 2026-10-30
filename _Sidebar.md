@@ -157,9 +157,17 @@ Info Screan
 <details><summary><b>About Printer</b></summary>
   <ul>
   <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
-  <li>Printer Info</li>
-  <li>Board Info</li>
-  <li><details><summary><b>Thermistors</summary>
+  <li> <a href="Printer-Info">Printer Info</b></a> </li>
+  <li><details><summary><b>Board Info</summary>
+      <ul>
+        <li> <a href="Creality-V4-(Board‐Typ)">Creality V4 (Board-Typ)</a> </li>
+        <li> <a href="Baud-(Baudrate)">Baud</a> </li>
+        <li> <a href="Protocol-(Kommunikationsprotokoll)">Protocol</a> </li>
+        <li> <a href="">PSU</a> </li>
+      </ul>
+  </details></li>
+
+  <li><details><summary><b>Thermistors</b></summary>
       <ul>
       <li> <a href="E1-(Hotend‐Thermistor)">E1</a> </li>
       <li> <a href="Min-Temp-&-Max-Temp-(Temperaturgrenzen)">Min Temp</a> </li>
@@ -169,7 +177,7 @@ Info Screan
       <li> <a href="Min-Temp-&-Max-Temp-(Temperaturgrenzen)">Min Temp</a> </li>
       <li> <a href="Min-Temp-&-Max-Temp-(Temperaturgrenzen)">Max Temp</a> </li>
       </ul>
-    </details></li>
+  </details></li>
   </ul>
 </details>
 
