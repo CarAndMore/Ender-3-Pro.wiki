@@ -14,7 +14,7 @@ Info Screan
     </ul>
   </details></li>
   <li><a href="Auto-Home">Auto Home</a></li>
- <li><a href="Tramming-Wizard-(Bettschrauben-Assistent)">Tramming Wizard</a></li>
+ <li><a href="Tramming-Wizard-(Bettschrauben‐Assistent)">Tramming Wizard</a></li>
 
   <li><a href="Bed-Leveling">Bed Leveling</a></li>
   <li><a href="Disable-Steppers">Disable Steppers</a></li>
