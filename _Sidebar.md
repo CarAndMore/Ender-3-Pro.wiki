@@ -148,9 +148,9 @@ Info Screan
 <details><summary><b>Change Filament</b></summary>
   <ul>
   <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
-  <li>Change Filament</li>
-  <li>Load Filament</li>
-  <li>Unload Filament</li>
+  <li><a href="Change-Filament">Change Filament</a></li>
+  <li><a href="Load-Filament">Load Filament</a></li>
+  <li><a href="Unload-Filament">Unload Filament</a></li>
   </ul>
 </details>
 
