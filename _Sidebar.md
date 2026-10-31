@@ -13,10 +13,11 @@ Info Screan
     <li><a href="Move-‐-Extruder">Extruder</a></li>
     </ul>
   </details></li>
-  <li>Auto Home</li>
+  <li><a href="Auto-Home">Auto Home</a></li>
   <li>Tramming Wizard</li>
-  <li>Bed Leveling</li>
-  <li>Disable Steppers</li>
+
+  <li><a href="Bed-Leveling">Bed Leveling</a></li>
+  <li><a href="Disable-Steppers">Disable Steppers</a></li>
   </ul>
 </details>
 
