@@ -24,9 +24,9 @@ Info Screan
 <details><summary><b>Temperature</b></summary>
   <ul>
   <li><span title="Zurück zum übergeordneten Menü">Main</span></li>
-  <li>Nozzle</li>
-  <li>Bed</li>
-  <li>Fan Speed</li>
+  <li><a href="Nozzle-(Düse)">Nozzle</a></li>
+  <li><a href="Bed-(Heizbett)">Bed</a></li>
+  <li><a href="Fan-Speed-(Lüftergeschwindigkeit)">Fan Speed</a></li>
   <li><details><summary>Preheat PLA</summary>
     <ul>
     <li><span title="Zurück zum übergeordneten Menü">Temperature</span></li>
