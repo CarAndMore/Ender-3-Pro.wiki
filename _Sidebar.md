@@ -31,16 +31,16 @@ Info Screan
     <ul>
     <li><span title="Zurück zum übergeordneten Menü">Temperature</span></li>
     <li><a href="Preheat-PLA---PETG">Preheat PLA</a></li>
-    <li><a href="Preheat-PLA-PETG-End">Preheat PETG End</a></li>
-    <li>Preheat PLA Bed</li>
+    <li><a href="Preheat-PLA-PETG-End">Preheat PLA End</a></li>
+    <li><a href="Preheat-PLA-PETG-Bed">Preheat PLA Bed</a></li>
     </ul>
   </details></li>
   <li><details><summary>Preheat PETG</summary>
     <ul>
     <li><span title="Zurück zum übergeordneten Menü">Temperature</span></li>
     <li><a href="Preheat-PLA---PETG">Preheat PETG</a></li>
-    <li><a href="Preheat-PLA-PETG-End">Preheat PLA End</a></li>
-    <li>Preheat PETG Bed</li>
+    <li><a href="Preheat-PLA-PETG-End">Preheat PETG End</a></li>
+    <li><a href="Preheat-PLA-PETG-Bed">Preheat PETG Bed</a></li>
     </ul>
   </details></li>
   <li><a href="Cooldown">Cooldown</a></li>
