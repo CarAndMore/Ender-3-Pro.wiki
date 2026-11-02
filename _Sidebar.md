@@ -43,7 +43,7 @@ Info Screan
     <li>Preheat PETG Bed</li>
     </ul>
   </details></li>
-  <li>Cooldown</li>
+  <li><a href="Cooldown">Cooldown</a></li>
   </ul>
 </details>
 
