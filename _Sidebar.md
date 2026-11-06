@@ -121,7 +121,7 @@ Info Screan
        <li><a href="E-in-mm³">E in mm^3</a></li>
        <li><a href="Unload-mm">Unload</a></li>
        <li><a href="load-mm">Load</a></li>
-       <li>Runout Dist mm</li>
+       <li><a href="Runout-Dist-mm">Runout Dist mm</a></li>
       </ul>
     </details></li>
     <li><a href="Initialize-EEPROM">Initialize EEPROM</a></li>
@@ -138,7 +138,7 @@ Info Screan
       <li> <a href="BLTouch-‐-SW‐Mode-(Software‐Mode)">SW-Mode</a> </li>
       </ul>
     </details></li>
-    <li>Runout Sensor</li>
+    <li><a href="Runout-Sensor">Runout Sensor</a></li>
     <li><a href="Configuration-‐-Power-Outage-(Stromausfall‐Absicherung)">Power Outage</a></li>
     <li><a href="Configuration-‐-Preheat-PLA-Conf---Preheat-PETG-Conf">Preheat PLA Conf</a></li>
     <li><a href="Configuration-‐-Preheat-PLA-Conf---Preheat-PETG-Conf">Preheat PETG Conf</a></li>
@@ -184,11 +184,8 @@ Info Screan
   </ul>
 </details>
 
-<details><summary><b>Change Media</b></summary>
-</details>
+<a href="Change-Media">Change Media</a>
 
-<details><summary><b>Print From Media</b></summary>
-</details>
-
+<a href="Print-From-Media">Print From Media</a>
 ## Bonus
 - [Benutzerdefinierter G‐Code](Mein-Benutzerdefinierter-G‐Code)
