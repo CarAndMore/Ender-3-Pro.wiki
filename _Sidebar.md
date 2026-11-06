@@ -121,6 +121,7 @@ Info Screan
        <li><a href="E-in-mm³">E in mm^3</a></li>
        <li><a href="Unload-mm">Unload</a></li>
        <li><a href="load-mm">Load</a></li>
+       <li><LoadRunout Didt mm</li>
       </ul>
     </details></li>
     <li><a href="Initialize-EEPROM">Initialize EEPROM</a></li>
@@ -137,6 +138,7 @@ Info Screan
       <li> <a href="BLTouch-‐-SW‐Mode-(Software‐Mode)">SW-Mode</a> </li>
       </ul>
     </details></li>
+    <li>Runout Sensor</li>
     <li><a href="Configuration-‐-Power-Outage-(Stromausfall‐Absicherung)">Power Outage</a></li>
     <li><a href="Configuration-‐-Preheat-PLA-Conf---Preheat-PETG-Conf">Preheat PLA Conf</a></li>
     <li><a href="Configuration-‐-Preheat-PLA-Conf---Preheat-PETG-Conf">Preheat PETG Conf</a></li>
