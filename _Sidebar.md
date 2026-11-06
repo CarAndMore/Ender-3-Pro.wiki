@@ -121,7 +121,7 @@ Info Screan
        <li><a href="E-in-mm³">E in mm^3</a></li>
        <li><a href="Unload-mm">Unload</a></li>
        <li><a href="load-mm">Load</a></li>
-       <li><LoadRunout Didt mm</li>
+       <li>Runout Dist mm</li>
       </ul>
     </details></li>
     <li><a href="Initialize-EEPROM">Initialize EEPROM</a></li>
